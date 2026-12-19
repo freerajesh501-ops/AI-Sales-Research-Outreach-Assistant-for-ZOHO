@@ -6,6 +6,10 @@
 ![Streamlit](https://img.shields.io/badge/UI-Streamlit-red)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+### [▶ Try the live demo](https://ai-sales-research-outreach-assistant-for-zoho-b5pgpr5p6twmakyq.streamlit.app/)
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ai-sales-research-outreach-assistant-for-zoho-b5pgpr5p6twmakyq.streamlit.app/)
+
 AI sales research and outreach workflow: it screens accounts against an ICP, works out pain points from cited sources, and drafts tone-controlled emails and LinkedIn messages. **Every claim is source-checked, and nothing goes out until a human approves it.**
 
 > **Practice project with sample data.** Every company, person, figure and source in `data/` is made up. The product sheet is sample text, not official Zoho features or pricing. Not affiliated with or endorsed by Zoho.
@@ -106,7 +110,7 @@ Run the tests (no API key needed; a fake model stands in for Gemini):
 pytest -q
 ```
 
-### Deploy on Streamlit Community Cloud
+### Deploy your own copy on Streamlit Community Cloud
 
 1. Go to [share.streamlit.io](https://share.streamlit.io), sign in with GitHub, click **Create app**.
 2. Pick this repo, branch `main`, main file `streamlit_app.py`.
