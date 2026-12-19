@@ -1,0 +1,12 @@
+{
+  "_note": "Sample positioning lines written for this demo. They are not official Zoho features, plans or prices. Replace them with your own approved product facts before real use.",
+  "product_name": "Zoho CRM (sample product sheet)",
+  "sender": {"name": "Aarav Sen", "role": "Account Executive"},
+  "lines": [
+    {"id": "P1", "text": "Field teams can log visits and orders from a mobile app, including when there is no network."},
+    {"id": "P2", "text": "Managers see a live pipeline dashboard instead of waiting for weekly reports."},
+    {"id": "P3", "text": "Leads and orders received on WhatsApp or email can be captured into the CRM."},
+    {"id": "P4", "text": "Data can be imported from existing spreadsheets and older CRM systems."},
+    {"id": "P5", "text": "A setup specialist helps configure the system during the first month."}
+  ]
+}

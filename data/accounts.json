@@ -1,0 +1,111 @@
+{
+  "_note": "All companies, people, figures and sources in this file are made up for a demo. Any resemblance to a real business is accidental.",
+  "accounts": [
+    {
+      "id": "ACC-1",
+      "name": "Saffron Ridge Pharma Distributors Pvt Ltd",
+      "city": "Ahmedabad",
+      "sector": "Pharmaceutical distribution",
+      "website": "saffronridge.example",
+      "contact": {"name": "Ms Nandini Shah", "first_name": "Nandini", "role": "Head of Sales Operations"},
+      "expected_verdict": "FIT",
+      "sources": [
+        {"id": "ACC-1-S1", "type": "Company website, About page", "date": null,
+         "text": "Saffron Ridge supplies medicines to chemists and hospitals across Gujarat and Rajasthan from 18 branches. Our field team visits more than 3,000 chemist outlets every month."},
+        {"id": "ACC-1-S2", "type": "Business news article", "date": "2026-08-04",
+         "text": "Ahmedabad-based Saffron Ridge Pharma Distributors now runs 24 branches and employs about 420 people, after opening six branches in Rajasthan this year."},
+        {"id": "ACC-1-S3", "type": "Job posting", "date": "2026-10-12",
+         "text": "Area Sales Manager, Saffron Ridge. You will lead part of our 32-member field sales team. Orders from chemists currently arrive over WhatsApp and are typed into Excel by branch staff at the end of each day."},
+        {"id": "ACC-1-S4", "type": "Account note from the sales team", "date": "2026-11-20",
+         "text": "Contact: Ms Nandini Shah, Head of Sales Operations. No CRM contract found in public sources."}
+      ]
+    },
+    {
+      "id": "ACC-2",
+      "name": "Kaveri Agritech Equipment Ltd",
+      "city": "Mysuru",
+      "sector": "Farm equipment manufacturing",
+      "website": "kaveriagritech.example",
+      "contact": {"name": "Mr Rohan Kulkarni", "first_name": "Rohan", "role": "Vice President, Sales"},
+      "expected_verdict": "FIT",
+      "sources": [
+        {"id": "ACC-2-S1", "type": "Company website, Home page", "date": null,
+         "text": "Kaveri Agritech makes tillers, sprayers and drip-irrigation kits at its Mysuru plant and sells through dealers in Karnataka, Tamil Nadu and Maharashtra. India's most innovative farm equipment brand."},
+        {"id": "ACC-2-S2", "type": "Industry directory listing", "date": "2026-03-01",
+         "text": "Kaveri Agritech Equipment Ltd. Employees: roughly 300."},
+        {"id": "ACC-2-S3", "type": "Annual report summary", "date": "2026-06-30",
+         "text": "Kaveri Agritech closed the year with around 360 employees, including a dealer-development team of 18 people who visit dealers every week."},
+        {"id": "ACC-2-S4", "type": "Job posting", "date": "2026-11-02",
+         "text": "Dealer Development Executive (5 openings). Our team records dealer visits in a desktop CRM installed at head office, so visit notes are entered only when executives return from the field."},
+        {"id": "ACC-2-S5", "type": "Anonymous online forum post", "date": "2026-11-15",
+         "text": "Heard Kaveri is planning big layoffs next quarter. Posted by: anonymous."},
+        {"id": "ACC-2-S6", "type": "Account note from the sales team", "date": "2026-11-20",
+         "text": "Contact: Mr Rohan Kulkarni, Vice President, Sales."}
+      ]
+    },
+    {
+      "id": "ACC-3",
+      "name": "Brightloom Textile Exports Pvt Ltd",
+      "city": "Tiruppur",
+      "sector": "Knitwear exports",
+      "website": "brightloom.example",
+      "contact": {"name": "Mr Karthik Raman", "first_name": "Karthik", "role": "Director, Business Development"},
+      "expected_verdict": "FIT_OPEN_QUESTIONS",
+      "sources": [
+        {"id": "ACC-3-S1", "type": "Company website, About page", "date": null,
+         "text": "Brightloom makes knitwear in Tiruppur for retail brands in Europe and India. Buyers send sample requests by email, and our merchandisers track each request in a spreadsheet."},
+        {"id": "ACC-3-S2", "type": "Export council member listing", "date": "2026-05-18",
+         "text": "Brightloom Textile Exports Pvt Ltd, Tiruppur. Workforce: 650."},
+        {"id": "ACC-3-S3", "type": "Account note from the sales team", "date": "2026-11-20",
+         "text": "Contact: Mr Karthik Raman, Director, Business Development. Size of the sales or merchandising team is not known."}
+      ]
+    },
+    {
+      "id": "ACC-4",
+      "name": "Northwind Hill Homestays",
+      "city": "Darjeeling",
+      "sector": "Hospitality",
+      "website": "northwindhill.example",
+      "contact": {"name": "Ms Pema Lepcha", "first_name": "Pema", "role": "Owner"},
+      "expected_verdict": "NOT_A_FIT",
+      "sources": [
+        {"id": "ACC-4-S1", "type": "Company website, Home page", "date": null,
+         "text": "Four family-run homestays in the hills of Darjeeling. Book directly with us or through travel apps."},
+        {"id": "ACC-4-S2", "type": "Local news article", "date": "2026-09-09",
+         "text": "Northwind Hill Homestays, which employs 22 people, won the district tourism award this year."},
+        {"id": "ACC-4-S3", "type": "Account note from the sales team", "date": "2026-11-20",
+         "text": "Contact: Ms Pema Lepcha, Owner."}
+      ]
+    },
+    {
+      "id": "ACC-5",
+      "name": "Indigo Arc Facility Services",
+      "city": "Kolkata",
+      "sector": "Facility management",
+      "website": "indigoarc.example",
+      "contact": {"name": "NOT_SUPPLIED", "first_name": "NOT_SUPPLIED", "role": "NOT_SUPPLIED"},
+      "expected_verdict": "INSUFFICIENT_INFO",
+      "sources": [
+        {"id": "ACC-5-S1", "type": "Company website, Home page", "date": null,
+         "text": "Indigo Arc provides housekeeping, security and maintenance services to offices and hospitals in Kolkata. Request a quote by calling our office."}
+      ]
+    },
+    {
+      "id": "ACC-6",
+      "name": "Meridian Cold Chain Logistics Pvt Ltd",
+      "city": "Navi Mumbai",
+      "sector": "Cold-chain logistics",
+      "website": "meridiancold.example",
+      "contact": {"name": "Ms Farah Qureshi", "first_name": "Farah", "role": "Chief Commercial Officer"},
+      "expected_verdict": "NOT_A_FIT",
+      "sources": [
+        {"id": "ACC-6-S1", "type": "Company website, About page", "date": null,
+         "text": "Meridian runs refrigerated warehouses in Navi Mumbai, Pune and Nagpur. India's most trusted cold-chain partner."},
+        {"id": "ACC-6-S2", "type": "Business news article", "date": "2026-02-14",
+         "text": "Meridian Cold Chain, which has about 780 employees and a 40-person enterprise sales team, signed a three-year agreement to move all its sales teams onto a CRM platform from another vendor."},
+        {"id": "ACC-6-S3", "type": "Account note from the sales team", "date": "2026-11-20",
+         "text": "Contact: Ms Farah Qureshi, Chief Commercial Officer."}
+      ]
+    }
+  ]
+}
